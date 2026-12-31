@@ -1,284 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kavindu Weerasuriya | Reels Showcase</title>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet" />
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    body {
-      font-family: 'Raleway', sans-serif;
-      background-color: #000000;
-      color: #f5f5f5;
-      overflow-x: hidden;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 20px;
-    }
-    header {
-      position: relative;
-      height: 100vh;
-      width: 100%;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 20px 0 40px;
-      user-select: none;
-    }
-    .video-background {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      overflow: hidden;
-      z-index: -1;
-      opacity: 0.6; /* 60% visibility */
-    }
-    .video-background iframe {
-      width: 100vw;
-      height: 56.25vw;
-      min-height: 100vh;
-      min-width: 177.77vh;
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      pointer-events: none;
-      filter: brightness(0.15) contrast(1.2);
-    }
-    #logo {
-      width: 100px;
-      margin-bottom: 15px;
-      cursor: pointer;
-      transition: opacity 0.3s ease;
-    }
-    #logo:hover {
-      opacity: 0.8;
-    }
-    header h1 {
-      font-size: 3.5rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: #ffffff;
-      margin-bottom: 10px;
-      text-align: center;
-      z-index: 1;
-    }
-    header p {
-      font-size: 1.2rem;
-      color: #ffcc00; /* yellow */
-      margin-bottom: 40px;
-      text-align: center;
-      z-index: 1;
-    }
-    .reels-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-      width: 100%;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 20px;
-      box-sizing: border-box;
-      z-index: 1;
-    }
-    .reel-card {
-      background: #1a1a1a;
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
-      transition: transform 0.3s ease;
-      color: #f5f5f5;
-      display: flex;
-      flex-direction: column;
-      border: 1px solid #333333;
-    }
-    .reel-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 8px 40px rgba(255, 255, 255, 0.15);
-    }
-    .reel-card img {
-      width: 100%;
-      display: block;
-      border-bottom: 1px solid #333333;
-      object-fit: cover;
-      height: 180px;
-      filter: brightness(0.9);
-      transition: filter 0.3s ease;
-    }
-    .reel-card:hover img {
-      filter: brightness(1);
-    }
-    .reel-content {
-      padding: 16px 20px;
-      flex-grow: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .reel-content h3 {
-      margin-bottom: 6px;
-      font-size: 1.1rem;
-      color: #ffffff;
-      text-align: center;
-    }
-    .reel-content p {
-      font-size: 0.9rem;
-      color: #bbbbbb;
-      margin-bottom: 10px;
-      text-align: center;
-    }
-    .reel-content a {
-      color: #ffcc00; /* yellow */
-      text-decoration: none;
-      font-weight: 600;
-      align-self: center;
-      border-bottom: 1px solid transparent;
-      transition: all 0.3s ease;
-      padding: 6px 20px;
-      border-radius: 9999px;
-      border: 1px solid #ffcc00;
-      user-select: none;
-    }
-    .reel-content a:hover {
-      background: #ffcc00;
-      color: #000000;
-      border-color: #ffcc00;
-    }
-    footer {
-      background: #0d0d0d;
-      text-align: center;
-      padding: 30px 10px;
-      font-size: 0.9rem;
-      color: #555555;
-      width: 100%;
-      margin-top: auto;
-    }
-    /* Responsive */
-    @media (max-width: 768px) {
-      header h1 {
-        font-size: 2.5rem;
-      }
-      header p {
-        font-size: 1rem;
-        margin-bottom: 20px;
-      }
-      .reel-card img {
-        height: 140px;
-      }
-    }
-    @media (max-width: 480px) {
-      header h1 {
-        font-size: 1.8rem;
-      }
-      header p {
-        font-size: 0.9rem;
-        margin-bottom: 15px;
-      }
-      .reel-card img {
-        height: 120px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kavindu Weerasuriya | DOP, Editor &amp; UI Designer</title>
+<meta name="description" content="Reels and films by Kavindu Weerasuriya, a DOP, editor and UI designer in Sri Lanka.">
+<meta property="og:title" content="Kavindu Weerasuriya">
+<meta property="og:description" content="DOP, editor and UI designer in Sri Lanka. Always looking for the next story.">
+<meta property="og:image" content="https://kavindu6.github.io/kavindu-reels/Media/web/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="Media/web/logo-yellow.png">
+<style>
+@font-face{font-family:"KW Serif";src:url(Media/web/serif.woff2);font-display:swap}
+@font-face{font-family:"KW Serif";font-style:italic;src:url(Media/web/serif-italic.woff2);font-display:swap}
+@font-face{font-family:"KW Sans";src:url(Media/web/sans.woff2);font-display:swap}
+:root{--yellow:#F8C20F;--ink:#F6EFE0;--paper:#121110;--red:#F8C20F;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+body{font:500 16px/1.6 "KW Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}a:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+h1,h2,.t{font-family:"KW Serif",Georgia,serif;font-weight:400;letter-spacing:-.015em;line-height:1.04;text-wrap:balance}
+.hero{position:relative;overflow:hidden;min-height:min(100svh,920px);display:flex;flex-direction:column;justify-content:space-between;padding:28px var(--pad) clamp(36px,6vw,72px);background:linear-gradient(rgba(18,17,16,.45),rgba(18,17,16,0) 26%,rgba(18,17,16,.1) 45%,rgba(18,17,16,.82) 82%,#121110),url(Media/web/hero.jpg) 42% 35%/cover #121110}.top,.intro{width:100%}
+.top,.intro{max-width:1240px;margin-inline:auto}.top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center}
+.top img{height:64px;display:block}
+.top nav{display:flex;gap:24px}.top nav a{padding:10px 0;text-underline-offset:5px;text-decoration-thickness:1px}
+.intro{position:relative;z-index:1;margin-top:200px}h1{max-width:900px}
+.name{font-size:17px;margin-bottom:14px}
+h1{font-size:clamp(46px,8vw,104px)}
+.job{margin-top:18px;font-size:17px}.play{display:inline-block;margin-top:26px;padding:12px 26px;border:1px solid var(--ink);border-radius:99px;text-decoration:none}.play:hover{background:var(--ink);color:#121110}
+.work{padding:clamp(56px,9vw,120px) var(--pad);}
+.work>*{max-width:1240px;margin-inline:auto}
+h2{font-size:clamp(36px,5vw,64px);margin-bottom:clamp(24px,4vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
+.card{text-decoration:none;display:block}.a{grid-column:span 7}.b{grid-column:span 5}.c{grid-column:span 12}
+.card img{width:100%;height:clamp(300px,34vw,440px);object-fit:cover;display:block;border-radius:4px;transition:filter .3s}
+.c img{height:clamp(320px,44vw,580px);object-position:50% 30%}
+.card:nth-child(2) img{object-position:50% 20%}.card:nth-child(4) img{object-position:50% 30%}
+.food2 img{object-position:0 50%}
+.card:hover img{filter:brightness(1.1)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;padding-top:12px}
+.t{font-size:28px}.w{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.card:hover .w{color:var(--red)}
+.film{border-top:1px solid #35312c;padding:clamp(56px,9vw,110px) var(--pad)}
+.film div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}.film h2{margin:0}h2 i{color:var(--yellow)}
+.btn{display:inline-block;background:var(--ink);color:#121110;text-decoration:none;padding:14px 28px;border-radius:99px}.btn:hover{background:var(--yellow)}
+footer{border-top:1px solid #35312c;padding:clamp(56px,9vw,110px) var(--pad) 32px}
+footer>*{max-width:1240px;margin-inline:auto}
+.links{display:flex;flex-wrap:wrap;gap:8px 32px;font-size:19px}.links a{padding:8px 0;text-underline-offset:6px;text-decoration-thickness:1px}
+.end{margin-top:64px;font-size:14px;color:#a79e8f}
+@media(max-width:720px){.a,.b,.c{grid-column:span 12}.top nav a:first-child{display:none}.card img,.c img{height:auto;aspect-ratio:4/3.6}.card.food2 img{aspect-ratio:1.85}}
+@media(min-width:900px){.hero{background:linear-gradient(rgba(18,17,16,.35),rgba(18,17,16,0) 22%,rgba(18,17,16,0) 80%,#121110),linear-gradient(90deg,rgba(14,20,20,0) 50%,rgba(14,20,20,.4) 78%),url(Media/web/hero.jpg) 67% 100%/cover #121110;padding-bottom:clamp(100px,16vh,170px)}.intro{padding-left:62%;margin-top:40px}h1{font-size:clamp(40px,4.5vw,68px)}}
+@media(max-width:899px){.hero{min-height:min(100svh,900px);background:linear-gradient(#0000 54%,#121110 69.5%),url(Media/web/hero.jpg) 50% 0/auto 70% no-repeat #121110;padding-bottom:20px}.intro{margin-top:min(54svh,500px)}.play{margin-top:18px}}
+@media(max-width:599px){.hero{background:linear-gradient(#0000 112vw,#121110 141vw),url(Media/web/hero-m.jpg) 50% 0/100% auto no-repeat #121110}.intro{margin-top:calc(136vw - 90px)}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="video-background">
-      <iframe
-        src="https://www.youtube.com/embed/qYqqfz--gW4?autoplay=1&mute=1&loop=1&playlist=qYqqfz--gW4&controls=0&showinfo=0&modestbranding=1&iv_load_policy=3&rel=0"
-        frameborder="0"
-        allow="autoplay; fullscreen"
-        allowfullscreen
-        title="Background Video"
-      ></iframe>
-    </div>
+<header class="hero">
+<div class="top"><img src="Media/web/logo-yellow.png" alt="Kavindu Weerasuriya logo"><nav><a href="#work">Reels</a><a href="#contact">Contact</a></nav></div>
+<div class="intro"><p class="name">Kavindu Weerasuriya</p><h1>Always looking for the next <i>story</i></h1><p class="job">DOP, editor &amp; UI designer in Sri Lanka</p><a class="play" href="https://www.instagram.com/reel/DDXoYtNu03R/" target="_blank" rel="noopener">Watch Happiness :)</a></div>
 
-    <!-- Logo with hover image swap -->
-    <img
-      id="logo"
-      src="Media/img/logo1.png"
-      alt="Kavindu Weerasuriya Logo"
-      style="cursor:pointer;"
-    />
-
-    <h1>Kavindu Weerasuriya</h1>
-    <p>Visual Artist & Content Creator</p>
-
-    <div class="reels-container">
-      <div class="reel-card">
-        <img src="Media/img/Reel1.png" alt="Happiness :)" />
-        <div class="reel-content">
-          <h3>Happiness :)</h3>
-          <p>Views: 667 | Likes: 28 | Comments: 8</p>
-          <a href="https://www.instagram.com/reel/DDXoYtNu03R/?igsh=MTIxa3Z5bTBxb3ljdg==" target="_blank" rel="noopener noreferrer">Play</a>
-        </div>
-      </div>
-      <div class="reel-card">
-        <img src="Media/img/Reel2.png" alt="Food v1.0" />
-        <div class="reel-content">
-          <h3>Food v1.0</h3>
-          <p>Views: 425 | Likes: 16 | Comments: 4</p>
-          <a href="https://www.instagram.com/reel/DBY9YpbtsZf/?igsh=MW44eTN2aTg5cW9jYQ==" target="_blank" rel="noopener noreferrer">Play</a>
-        </div>
-      </div>
-      <div class="reel-card">
-        <img src="Media/img/Reel3.png" alt="Food v1.1" />
-        <div class="reel-content">
-          <h3>Food v1.1</h3>
-          <p>Views: 751 | Likes: 34 | Comments: 4</p>
-          <a href="https://www.instagram.com/reel/DES-tPZOb8p/?igsh=MXJ1dmVmaHhnend6dQ==" target="_blank" rel="noopener noreferrer">Play</a>
-        </div>
-      </div>
-      <div class="reel-card">
-        <img src="Media/img/Reel4.png" alt="Me" />
-        <div class="reel-content">
-          <h3>Me</h3>
-          <p>Views: 658 | Likes: 28 | Comments: 6</p>
-          <a href="https://www.instagram.com/reel/C5TjQdCMpQx/?igsh=N2R5Z3Q1bXhrOGNv" target="_blank" rel="noopener noreferrer">Play</a>
-        </div>
-      </div>
-      <div class="reel-card">
-        <img src="Media/img/Reel5.png" alt="AfterReel" />
-        <div class="reel-content">
-          <h3>AfterReel</h3>
-          <p>Views: 1 | Likes: 1 | Comments: 1</p>
-          <a href="https://www.instagram.com/reel/DJguhZVMgQy/?igsh=MXVqdWVjc25tOThycw==" target="_blank" rel="noopener noreferrer">Play</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <footer>
-    &copy; 2025 Kavindu Weerasuriya. All rights reserved.
-  </footer>
-
-  <script>
-    // Logo click redirects to your Instagram
-    const logo = document.getElementById('logo');
-    logo.addEventListener('click', () => {
-      window.open('https://www.instagram.com/kavindu.weerasuriya?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==', '_blank');
-    });
-
-    // Hover swap for logo image
-    const originalLogo = 'Media/img/logo1.png';
-    const hoverLogo = 'Media/img/logo2.png'; // Replace with your hover logo path
-
-    logo.addEventListener('mouseenter', () => {
-      logo.src = hoverLogo;
-    });
-    logo.addEventListener('mouseleave', () => {
-      logo.src = originalLogo;
-    });
-  </script>
+</header>
+<main>
+<section class="work" id="work"><h2>More <i>reels</i></h2><div class="grid"><a class="card a food2" href="https://www.instagram.com/reel/DES-tPZOb8p/" target="_blank" rel="noopener"><img src="Media/web/reel3.jpg" alt="Kavindu on a sofa with headphones, looking at his phone" loading="lazy"><span class="cap"><span class="t">Food v1.1</span><span class="w">Watch</span></span></a><a class="card b" href="https://www.instagram.com/reel/DBY9YpbtsZf/" target="_blank" rel="noopener"><img src="Media/web/reel2.jpg" alt="Kavindu holding an iron and a brush in a kitchen" loading="eager"><span class="cap"><span class="t">Food v1.0</span><span class="w">Watch</span></span></a><a class="card b" href="https://www.instagram.com/reel/C5TjQdCMpQx/" target="_blank" rel="noopener"><img src="Media/web/reel4.jpg" alt="A person sitting alone, looking at the sea" loading="lazy"><span class="cap"><span class="t">Me</span><span class="w">Watch</span></span></a><a class="card a" href="https://www.instagram.com/reel/DJguhZVMgQy/" target="_blank" rel="noopener"><img src="Media/web/reel5.jpg" alt="A bass player and a singer on stage" loading="lazy"><span class="cap"><span class="t">AfterReel</span><span class="w">Watch</span></span></a></div></section>
+<section class="film"><div><h2>Watch <i>sathuta</i></h2><a class="btn" href="https://www.youtube.com/watch?v=qYqqfz--gW4" target="_blank" rel="noopener">Play on YouTube</a></div></section>
+</main>
+<footer id="contact"><h2>Have a story? <i>Tell me.</i></h2>
+<div class="links"><a href="https://www.instagram.com/kvndu.v" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@kavindu.weerasuriya" target="_blank" rel="noopener">TikTok</a><a href="https://www.linkedin.com/in/kavindu-w-0a015b190/" target="_blank" rel="noopener">LinkedIn</a></div>
+<p class="end">&copy; 2026 Kavindu Weerasuriya</p></footer>
 </body>
 </html>
